@@ -8,6 +8,24 @@ Developed by **DannyVdH**, the creator of ADAM+.
 
 ![CVForge game selection menu](CVForge1.png)
 
+---
+
+## 💾 Downloads
+
+[![release](https://img.shields.io/badge/Latest%20release-windows8+_64_ZIP-green.svg)](https://github.com/dvdh1961/CVForge/releases/download/0.1.12.26/FPGA_CVFORGE_0.1.12.26.zip)
+![Current Release](https://img.shields.io/badge/Version-V0.1.12.26-yellow)
+![Downloads](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/dvdh1961/CVForge/main/stats/downloads.json&label=Downloads&query=display_total&color=orange)
+
+![Stars](https://img.shields.io/github/stars/dvdh1961/CVForge)
+![Issues](https://img.shields.io/github/issues/dvdh1961/CVForge)
+
+[![Support me on Patreon](https://img.shields.io/badge/Support%20me%20on-Patreon-FF424D?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/cw/DannyVdH)
+
+---
+
+## 🚀 Versions
+
+Version 0.1.12.26 FPGA
 ## Features
 
 | Feature | Details |
