@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW5A-25A" pn="GW5A-LV25MG121NC1/I0">gw5a25a-002</Device>
+    <FileList>
+        <File path="src/gowin_clkdiv/gowin_clkdiv.v" type="file.verilog" enable="1"/>
+        <File path="src/gowin_pll/gowin_pll.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_defines.vh" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_enc.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_openldi.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_pong.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_tcard.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_term.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_tmds.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_utils.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi/svo_vdma.v" type="file.verilog" enable="1"/>
+        <File path="src/top.v" type="file.verilog" enable="1"/>
+        <File path="src/hdmi.cst" type="file.cst" enable="1"/>
+        <File path="src/hdmi.sdc" type="file.sdc" enable="1"/>
+        <File path="src/coleco_boot/tv80_alu.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/tv80_core.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/tv80_mcode.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/tv80_reg.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/tv80s.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_memory.v" type="file.verilog" enable="1"/>
+            <File path="src/sn30_usb/usb_hid_host.v" type="file.verilog" enable="0"/>
+        <File path="src/sn30_usb/ukp.v" type="file.verilog" enable="1"/>
+        <File path="src/sn30_usb/hid.v" type="file.verilog" enable="0"/>
+        <File path="src/sn30_usb/usb_hid_host_rom.v" type="file.verilog" enable="1"/>
+        <File path="src/sn30_usb/primer25k_sn30.v" type="file.verilog" enable="1"/>
+        <File path="src/sn30_usb/gowin_usb_pll.v" type="file.verilog" enable="1"/>
+    <File path="src/sn30_usb/primer25k_usb_status.v" type="file.verilog" enable="0"/>
+            <File path="src/coleco_boot/primer25k_mister_z80.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_mister_frames.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_mister_psg.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/sn76489_audio.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_hdmi_audio.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/hdmi_packet_encoder.v" type="file.verilog" enable="1"/>
+    <File path="src/coleco_boot/primer25k_sd_sector.v" type="file.verilog" enable="1"/>
+<File path="src/coleco_boot/primer25k_fat32.v" type="file.verilog" enable="1"/>
+<File path="src/coleco_boot/primer25k_rom_menu.v" type="file.verilog" enable="1"/>
+<File path="src/coleco_boot/primer25k_lfn.v" type="file.verilog" enable="1"/>
+            <File path="src/coleco_boot/primer25k_cart_bus.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_sdram.v" type="file.verilog" enable="1"/>
+            <File path="src/coleco_boot/ym2149_audio.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_mister_ay.v" type="file.verilog" enable="1"/>
+            <File path="src/coleco_boot/primer25k_epx_lines.v" type="file.verilog" enable="1"/>
+            <File path="src/coleco_boot/f18a_core.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_f18a_host.v" type="file.verilog" enable="1"/>
+        <File path="src/coleco_boot/primer25k_f18a_pll.v" type="file.verilog" enable="1"/>
+    </FileList>
+</Project>
