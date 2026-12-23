@@ -6,7 +6,7 @@ CVForge is a ColecoVision-compatible FPGA core for the **Sipeed Tang Primer 25K 
 
 Developed by **DannyVdH**, the creator of ADAM+.
 
-![CVForge game selection menu](CVForge1.png)
+![CVForge game selection menu](CVForge2.png)
 
 ## Features
 
