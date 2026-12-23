@@ -12,7 +12,7 @@ Developed by **DannyVdH**, the creator of ADAM+.
 
 ## 💾 Downloads
 
-[![release](https://img.shields.io/badge/Latest%20release-FPGA_CVFORGE-green.svg)](https://github.com/dvdh1961/CVForge/releases/download/0.1.12.26/CVFprge_V0.1.12.26.zip)
+[![release](https://img.shields.io/badge/Latest%20release-FPGA_CVFORGE-green.svg)](https://github.com/dvdh1961/CVForge/releases/download/V0.1.12.26/CVForge_V0.1.12.26.zip)
 ![Current Release](https://img.shields.io/badge/Version-V0.1.12.26-yellow)
 ![Total Downloads](https://img.shields.io/github/downloads/dvdh1961/CVForge/total?color=orange)
 
